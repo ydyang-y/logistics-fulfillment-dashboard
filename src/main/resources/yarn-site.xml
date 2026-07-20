@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- YARN ResourceManager运行在machine2。 -->
+<configuration>
+    <property>
+        <name>yarn.resourcemanager.hostname</name>
+        <value>192.168.40.130</value>
+    </property>
+    <property>
+        <name>yarn.resourcemanager.address</name>
+        <value>192.168.40.130:8032</value>
+    </property>
+</configuration>

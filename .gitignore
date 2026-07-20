@@ -1,0 +1,17 @@
+# Python与Streamlit本机缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# IDEA/Maven构建产物
+.idea/
+target/
+
+# 原始数据体积较大；公开看板只需要ADS导出的四份汇总CSV。
+/data/raw/*.csv
+
+# 临时文件与系统文件
+.DS_Store
+Thumbs.db
